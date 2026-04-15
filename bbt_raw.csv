@@ -1,0 +1,16 @@
+id,full_name,nick_name,role,gender,iq,occupation,university,city,join_year,status
+1,Sheldon Lee Cooper,Shelly,Main,Male,187,Theoretical Physicist,Caltech,Pasadena,2007,Active
+2,Leonard Hofstadter,,Main,Male,173,Experimental Physicist,Caltech,Pasadena,2007,Active
+3,Howard Joel Wolowitz,Howie,Main,Male,N/A,Aerospace Engineer,MIT,Pasadena,2007,Active
+4,Rajesh Ramayan Koothrappali,Raj,Main,Male,N/A,Astrophysicist,Caltech,Pasadena,2007,Active
+5,Penny Hofstadter,Penny,Main,Female,N/A,Pharmaceutical Sales Rep,,Omaha,2007,Active
+6,Bernadette Maryann Rostenkowski-Wolowitz,Bernie,Main,Female,N/A,Microbiologist,UCLA,Pasadena,2009,Active
+7,Amy Farrah Fowler,,Main,Female,N/A,Neurobiologist,Harvard,Pasadena,2010,Active
+8,Stuart Bloom,,Supporting,Male,N/A,Comic Book Store Owner,,Pasadena,2008,Active
+9,Barry Kripke,,Supporting,Male,N/A,Physicist,Caltech,Pasadena,2008,Active
+10,Wil Wheaton,Wil,Supporting,Male,N/A,Actor,,Pasadena,2009,Active
+11,Priya Koothrappali,,Recurring,Female,N/A,Lawyer,,London,2010,Inactive
+12,Leslie Winkle,,Recurring,Female,N/A,Experimental Physicist,Caltech,Pasadena,2007,Inactive
+13,Zack Johnson,,Recurring,Male,N/A,Menu Designer,,Pasadena,2009,Inactive
+14,Mary Cooper,,Recurring,Female,N/A,Homemaker,,Galveston,2007,Active
+15,Alfred Hofstadter,,Recurring,Male,N/A,Anthropologist,,Princeton,2012,Active
